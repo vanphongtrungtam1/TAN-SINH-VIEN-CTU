@@ -1,0 +1,37 @@
+WEBSITE TƯ VẤN TÂN SINH VIÊN CTU
+Trung tâm Ngoại ngữ, Đại học Cần Thơ
+
+GÓI FILE NÀY ĐÃ ÁP DỤNG 4 THAY ĐỔI
+1. Đổi nội dung website sang TƯ VẤN TÂN SINH VIÊN CTU.
+2. Tab TOEIC 450 thêm: "Thi tại Trung tâm Ngoại ngữ, Đại học Cần Thơ".
+3. Tab Road to VSTEP: thẻ Road to VSTEP B1 đổi sang màu cam.
+4. Tab Q&A: đã xóa hoàn toàn khối NHÓM ZALO / Quét QR / Mã QR sẽ được bổ sung sau.
+
+CÁCH UPLOAD LÊN REPOSITORY HIỆN TẠI
+Repository: vanphongtrungtam1/ctump3
+
+1. Giải nén file ZIP.
+2. Upload 3 file sau vào thư mục gốc của repository:
+   - index.html
+   - style.css
+   - script.js
+3. Khi GitHub hỏi, chọn Replace/Overwrite các file trùng tên.
+4. KHÔNG xóa các file ảnh đang có trong repository:
+   - logo-cfl.jpg
+   - logo-35-nam.jpg
+   - fanpage-cfl.png
+   - owlie-welcome.png
+   - owlie-vstep.png
+   - owlie-ielts.png
+   - owlie-toeic.png
+   - owlie-buffet.png
+5. Commit changes vào nhánh main.
+6. GitHub Pages sẽ cập nhật trên cùng địa chỉ:
+   https://vanphongtrungtam1.github.io/ctump3/
+
+Link Zalo có thể tiếp tục dùng:
+https://vanphongtrungtam1.github.io/ctump3/?zarsrc=411&utm_source=zalo&utm_medium=zalo&utm_campaign=zalo
+
+LƯU Ý
+- Gói này dùng lại đúng tên các file ảnh đang tồn tại trong repository hiện tại.
+- Không cần thay đổi Settings > Pages nếu website hiện tại đang hoạt động bình thường.
